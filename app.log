@@ -1,0 +1,9 @@
+{"level":"error","message":"400 - Bad Request - /bad-request - GET - ::1","timestamp":"2025-02-18T11:06:27.554Z"}
+{"level":"error","message":"401 - Unauthorized Access - /unauthorized - GET - ::1","timestamp":"2025-02-18T11:06:44.203Z"}
+{"level":"error","message":"403 - Forbidden - /forbidden - GET - ::1","timestamp":"2025-02-18T11:06:50.849Z"}
+{"level":"error","message":"404 - Resource Not Found - /not-found - GET - ::1","timestamp":"2025-02-18T11:06:59.585Z"}
+{"level":"error","message":"404 - Resource Not Found - /not-found - GET - ::1","timestamp":"2025-02-18T11:09:15.440Z"}
+{"level":"error","message":"404 - Resource Not Found - /not-found - GET - ::1","timestamp":"2025-02-18T11:10:33.962Z"}
+{"level":"error","message":"404 - Resource Not Found - /not-found - GET - ::1","timestamp":"2025-02-18T11:11:46.960Z"}
+{"level":"error","message":"404 - Resource Not Found - /not-found - GET - ::1","timestamp":"2025-02-18T11:11:51.372Z"}
+{"level":"error","message":"403 - Forbidden - /forbidden - GET - ::1","timestamp":"2025-02-18T11:12:09.765Z"}
